@@ -14,7 +14,7 @@
 | Artifact | Size | Signing | SHA-256 |
 |---|---|---|---|
 | `AyeBeeCLIPS-1.0.0-release.apk` *(recommended)* | **46 MB** | V2 Release (`CN=AyeBee CLIPS, O=AyeBee`) — R8 code & resource shrunk | `cadb7bab6f311c1b9fab2abbebbd1e9dac03765a05a177625d6d8c7a0985d1fb` |
-| `AyeBeeCLIPS-1.0.0-debug.apk` | **86 MB** | V2 Android Debug | `50a0a29532995579680a5d05c6b07ef7376b8c1162b2393fd7c3aa4f77a09005` |
+| `AyeBeeCLIPS-1.0.0-debug.apk` | **86 MB** | V2 Android Debug | `50a0a29532995579680a5d05c6b07ef7376b8c1162b2393fd7c3aa4f77a09005` *(checksum retained for verification — this debug build is **not published**; download the release APK instead)* |
 | `AyeBeeCLIPS-sop-1.0.0-src.tar.gz` | Source + `.git` | Clean repo at `v1.0.0` (no keystore / `local.properties` / APKs / photos) | — |
 | `LAUNCH.md` | Docs | Copy of `docs/LAUNCH.md` | — |
 | `TECHNICAL.md` | Docs | Copy of `docs/TECHNICAL.md` | — |
@@ -47,7 +47,7 @@
 ## 3. Installation & Upgrade Guide
 
 ### Fresh install or switch to `v1.0.0` Release APK *(recommended)*
-1. Download **`AyeBeeCLIPS-1.0.0-release.apk`** from Drive `Antigravity/`.
+1. Download **`AyeBeeCLIPS-1.0.0-release.apk`** from the [GitHub Releases page](https://github.com/ayebeehub/ayebee-clips/releases/latest) and check its SHA-256 against the table in section 1.
 2. If you previously installed a debug-signed build (`v0.1.0`–`v0.4.0`), **uninstall the old app first** (Android blocks installing a release-signed APK over a debug-signed APK).
    - **Your saved photos in `Pictures/myCLIPS/` stay safely on your phone.** Uninstalling only clears app-private metadata (`settings.json`, unsaved staged batches, and `albums.json`). Finish/save any staged batch before uninstalling.
 3. Open the downloaded APK and allow installation from your browser/Files app.

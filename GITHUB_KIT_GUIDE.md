@@ -2,7 +2,7 @@
 
 Everything in this archive is ready to push directly to a **new GitHub repository** — zero secrets, zero keystores, zero `local.properties`, zero APKs, and zero personal photos are included.
 
-> **Privacy reminder (`PRD.md` §10):** Your project rules specify keeping the GitHub repo **private** if you want it restricted to yourself. If you decide to make it **public**, review `PRD.md` and `docs/` first (all personal scans, keys, and VM-specific paths have already been stripped from this kit).
+> **Privacy reminder (`PRD.md` §10):** The published repository is **public and MIT-licensed** — anyone may download, build, fork and use it. What stays private is your own data: real scans, keystores, `local.properties` and VM-specific paths are excluded from this kit and must never be committed.
 
 ---
 
@@ -41,7 +41,7 @@ If you want all 10 historical commits from development, clone/extract `AyeBeeCLI
 1. On GitHub, go to **Releases → Draft a new release**.
 2. Choose tag **`v1.0.0`**, title: **`AyeBee CLIPS v1.0.0 — Official Launch`**.
 3. Copy-paste the contents of **`RELEASE_NOTES_v1.0.0.md`** into the release description.
-4. Attach **`AyeBeeCLIPS-1.0.0-release.apk`** (46 MB) — and optionally `AyeBeeCLIPS-1.0.0-debug.apk` (86 MB) — from Drive `Antigravity/`. *(APKs are intentionally excluded from git/this zip so the repo stays lightweight.)*
+4. Attach **`AyeBeeCLIPS-1.0.0-release.apk`** (46 MB) to the **GitHub Release** as an asset — never to the repo tree. *(APKs are intentionally excluded from git/this zip so the repo stays lightweight; the debug build is not published.)*
 5. Click **Publish release**.
 
 ---

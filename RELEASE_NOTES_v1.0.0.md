@@ -23,7 +23,7 @@ The first official launch release of **AyeBee CLIPS** — a 100% offline Android
 | File | Size | SHA-256 |
 |---|---|---|
 | `AyeBeeCLIPS-1.0.0-release.apk` *(recommended)* | 46 MB | `cadb7bab6f311c1b9fab2abbebbd1e9dac03765a05a177625d6d8c7a0985d1fb` |
-| `AyeBeeCLIPS-1.0.0-debug.apk` | 86 MB | `50a0a29532995579680a5d05c6b07ef7376b8c1162b2393fd7c3aa4f77a09005` |
+| `AyeBeeCLIPS-1.0.0-debug.apk` | 86 MB | `50a0a29532995579680a5d05c6b07ef7376b8c1162b2393fd7c3aa4f77a09005` *(checksum retained for verification — this debug build is **not published**; use the release APK)* |
 
 ## Upgrading from `v0.1.0`–`v0.4.0`
 Save any staged batch first, uninstall the old debug-signed build once, then install **`AyeBeeCLIPS-1.0.0-release.apk`**. Your saved photos in `Pictures/myCLIPS/` remain safely on your device.

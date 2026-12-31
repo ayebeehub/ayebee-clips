@@ -126,7 +126,7 @@ Pictures/myCLIPS/
 - `allowBackup` is `false`. No analytics, crash reporting or other network SDKs.
 - Drive upload is done by the drive app after the user picks it in the share sheet (`ClipData` grants attached for Android 13–17).
 - Outside the app's control: gallery backup apps can upload `Pictures` folders. Check they exclude `myCLIPS`.
-- Real photos, test scans, APKs, keystores, and `local.properties` are never committed to git. Any GitHub repo is private.
+- Real photos, test scans, APKs, keystores, and `local.properties` are never committed to git. The repository itself is **public and MIT-licensed** — anyone may download, build, fork and use it. The data stays private, never the source.
 
 ## 11. Technical design
 | Layer | Choice |
