@@ -1,0 +1,31 @@
+name: Feature Request
+description: Suggest an offline-friendly enhancement for AyeBee CLIPS.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Reminder: AyeBee CLIPS is **100% offline** with **deterministic OpenCV imaging** (no cloud APIs, no AI redrawing, no extra permissions).
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / Use Case
+      description: What print-scanning workflow would this improve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+    validations:
+      required: true
+  - type: checkboxes
+    id: offline-check
+    attributes:
+      label: Offline & Privacy Check
+      options:
+        - label: This feature requires NO network / INTERNET permission.
+          required: true
+        - label: This feature requires NO additional storage permissions.
+          required: true

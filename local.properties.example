@@ -1,0 +1,11 @@
+# Copy this file to local.properties (gitignored) and fill in your local paths.
+# NEVER commit local.properties or signing keys/passwords.
+
+sdk.dir=/path/to/android-sdk
+
+# Optional release signing (or pass via env vars:
+# AYEBEE_KEYSTORE_PATH, AYEBEE_KEYSTORE_PASS, AYEBEE_KEY_ALIAS, AYEBEE_KEY_PASS)
+# ayebee.keystore.path=/path/outside/repo/ayebee-clips-release.jks
+# ayebee.keystore.password=CHANGE_ME
+# ayebee.key.alias=ayebee_clips
+# ayebee.key.password=CHANGE_ME

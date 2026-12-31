@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 380" width="1120" height="380" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#19172B"/>
+      <stop offset="55%" stop-color="#232541"/>
+      <stop offset="100%" stop-color="#13252E"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#81B69D"/>
+    </marker>
+    <filter id="shadow" x="-6%" y="-6%" width="112%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect width="1120" height="380" rx="20" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1118" height="378" rx="19" fill="none" stroke="rgba(255,255,255,0.14)"/>
+
+  <!-- Header -->
+  <text x="36" y="42" fill="#F8F0D2" font-size="22" font-weight="800">AyeBee <tspan fill="#81B69D">CLIPS</tspan> — 100% On-Device Processing Pipeline</text>
+  <rect x="850" y="20" width="234" height="28" rx="14" fill="rgba(129,182,157,0.18)" stroke="rgba(129,182,157,0.5)"/>
+  <text x="967" y="39" fill="#9ED5BA" font-size="12" font-weight="700" text-anchor="middle">ZERO INTERNET • DETERMINISTIC OPENCV</text>
+
+  <!-- Row 1: Pipeline nodes -->
+  <g filter="url(#shadow)">
+    <!-- Node 1: Capture -->
+    <rect x="36" y="88" width="152" height="106" rx="14" fill="#2A2F4A" stroke="rgba(228,87,46,0.75)" stroke-width="1.5"/>
+    <text x="112" y="114" fill="#FFB399" font-size="11" font-weight="700" text-anchor="middle">1 • CAPTURE / IMPORT</text>
+    <text x="112" y="138" fill="#F4F2EE" font-size="13" font-weight="700" text-anchor="middle">CameraX 1.7.0</text>
+    <text x="112" y="157" fill="#C0C4D4" font-size="11" text-anchor="middle">1-shot / 2–5 glare burst</text>
+    <text x="112" y="173" fill="#C0C4D4" font-size="11" text-anchor="middle">Photo Picker (0 perms)</text>
+
+    <!-- Node 2: Glare Merger -->
+    <rect x="216" y="88" width="152" height="106" rx="14" fill="#2A2F4A" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+    <text x="292" y="114" fill="#81B69D" font-size="11" font-weight="700" text-anchor="middle">2 • GLARE MERGE</text>
+    <text x="292" y="138" fill="#F4F2EE" font-size="13" font-weight="700" text-anchor="middle">GlareMerger.kt</text>
+    <text x="292" y="157" fill="#C0C4D4" font-size="11" text-anchor="middle">ORB + RANSAC align</text>
+    <text x="292" y="173" fill="#C0C4D4" font-size="11" text-anchor="middle">64px masked median</text>
+
+    <!-- Node 3: Blur + Split -->
+    <rect x="396" y="88" width="152" height="106" rx="14" fill="#2A2F4A" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+    <text x="472" y="114" fill="#81B69D" font-size="11" font-weight="700" text-anchor="middle">3 • BLUR &amp; SPLIT</text>
+    <text x="472" y="138" fill="#F4F2EE" font-size="13" font-weight="700" text-anchor="middle">PrintSplitter v3</text>
+    <text x="472" y="157" fill="#C0C4D4" font-size="11" text-anchor="middle">Laplacian blur check</text>
+    <text x="472" y="173" fill="#C0C4D4" font-size="11" text-anchor="middle">Lab modes + container drop</text>
+
+    <!-- Node 4: Auto-Rotate & Restore -->
+    <rect x="576" y="88" width="152" height="106" rx="14" fill="#2A2F4A" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+    <text x="652" y="114" fill="#81B69D" font-size="11" font-weight="700" text-anchor="middle">4 • RESTORE</text>
+    <text x="652" y="138" fill="#F4F2EE" font-size="13" font-weight="700" text-anchor="middle">PhotoRestorer.kt</text>
+    <text x="652" y="157" fill="#C0C4D4" font-size="11" text-anchor="middle">Sideways auto-rotate</text>
+    <text x="652" y="173" fill="#C0C4D4" font-size="11" text-anchor="middle">WB + Lab CLAHE + 8 presets</text>
+
+    <!-- Node 5: Review & Edit -->
+    <rect x="756" y="88" width="152" height="106" rx="14" fill="#2A2F4A" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+    <text x="832" y="114" fill="#81B69D" font-size="11" font-weight="700" text-anchor="middle">5 • REVIEW &amp; FIX</text>
+    <text x="832" y="138" fill="#F4F2EE" font-size="13" font-weight="700" text-anchor="middle">Compose UI</text>
+    <text x="832" y="157" fill="#C0C4D4" font-size="11" text-anchor="middle">Crop, 4-corner warp</text>
+    <text x="832" y="173" fill="#C0C4D4" font-size="11" text-anchor="middle">Keep / Replace originals</text>
+
+    <!-- Node 6: MediaStore Save -->
+    <rect x="936" y="88" width="148" height="106" rx="14" fill="#213C35" stroke="#81B69D" stroke-width="1.5"/>
+    <text x="1010" y="114" fill="#9ED5BA" font-size="11" font-weight="700" text-anchor="middle">6 • SAVE &amp; SHARE</text>
+    <text x="1010" y="138" fill="#F4F2EE" font-size="13" font-weight="700" text-anchor="middle">MediaStore</text>
+    <text x="1010" y="157" fill="#DCE4E1" font-size="11" text-anchor="middle">Pictures/myCLIPS/</text>
+    <text x="1010" y="173" fill="#DCE4E1" font-size="11" text-anchor="middle">No GPS • Share Sheet</text>
+  </g>
+
+  <!-- Arrows -->
+  <line x1="188" y1="141" x2="213" y2="141" stroke="#81B69D" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="368" y1="141" x2="393" y2="141" stroke="#81B69D" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="548" y1="141" x2="573" y2="141" stroke="#81B69D" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="728" y1="141" x2="753" y2="141" stroke="#81B69D" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="908" y1="141" x2="933" y2="141" stroke="#81B69D" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Bottom lane: Persistence & Runtime Isolation -->
+  <rect x="36" y="232" width="332" height="114" rx="14" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.14)"/>
+  <text x="56" y="258" fill="#FFB399" font-size="12" font-weight="700">CONCURRENCY (BatchManager.kt)</text>
+  <text x="56" y="280" fill="#E4E6EF" font-size="12">• workerScope (parallelism 1): OpenCV jobs</text>
+  <text x="56" y="299" fill="#E4E6EF" font-size="12">• persistScope (parallelism 1): atomic JSON</text>
+  <text x="56" y="318" fill="#E4E6EF" font-size="12">• batchEpoch counter drops stale cleared jobs</text>
+  <text x="56" y="335" fill="#9FA6BC" font-size="11">Dynamic RAM decode cap: 3200 / 4096 / 5120 px</text>
+
+  <rect x="394" y="232" width="332" height="114" rx="14" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.14)"/>
+  <text x="414" y="258" fill="#9ED5BA" font-size="12" font-weight="700">APP-PRIVATE STORAGE (allowBackup=false)</text>
+  <text x="414" y="280" fill="#E4E6EF" font-size="12">• batch_state.json + batch/ (survives kills)</text>
+  <text x="414" y="299" fill="#E4E6EF" font-size="12">• settings.json (pure-Kotlin MiniJson codec)</text>
+  <text x="414" y="318" fill="#E4E6EF" font-size="12">• saved_library.json (URI index, 0 image dupes)</text>
+  <text x="414" y="335" fill="#9FA6BC" font-size="11">4-stage URI loader: ImageDecoder → Thumb → FD → Bytes</text>
+
+  <rect x="752" y="232" width="332" height="114" rx="14" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.14)"/>
+  <text x="772" y="258" fill="#8CC4FF" font-size="12" font-weight="700">OUTPUT &amp; PRIVACY BOUNDARY</text>
+  <text x="772" y="280" fill="#E4E6EF" font-size="12">• enhanced/&lt;Album&gt;/&lt;Album&gt;_TS-NN.jpg</text>
+  <text x="772" y="299" fill="#E4E6EF" font-size="12">• originals/&lt;Album&gt;/&lt;Album&gt;_TS-NN_orig.jpg</text>
+  <text x="772" y="318" fill="#E4E6EF" font-size="12">• originals/pages/&lt;Album&gt;/..._page.jpg</text>
+  <text x="772" y="335" fill="#9FA6BC" font-size="11">USB copy or Share Sheet (ClipData grants) • No GPS</text>
+</svg>

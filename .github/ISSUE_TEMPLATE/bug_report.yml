@@ -1,0 +1,53 @@
+name: Bug Report
+description: Report a crash, rendering issue, or print-splitting problem in AyeBee CLIPS.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please **do not attach personal family photos** to public issues. Use synthetic/test prints if sharing images.
+  - type: input
+    id: version
+    attributes:
+      label: App Version
+      placeholder: "e.g., 1.0.0 (versionCode 10)"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device & Android Version
+      placeholder: "e.g., OnePlus 15, Android 16 / OxygenOS 16"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Scan Mode / Screen
+      options:
+        - Scan (Album page)
+        - Scan (Single)
+        - Glare burst (2–5 shots)
+        - Review / Fix Photo / Crop / Filters
+        - Corners & Perspective
+        - Albums / Share / Post-save edits
+        - Settings / About / Import
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open...
+        2. Tap...
+        3. See error...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs Actual Behavior
+    validations:
+      required: true

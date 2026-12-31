@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.ScanOldPhotos" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/sop_bg_dark</item>
+        <item name="android:statusBarColor">@color/sop_bg_dark</item>
+        <item name="android:navigationBarColor">@color/sop_bg_dark</item>
+    </style>
+</resources>
