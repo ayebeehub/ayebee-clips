@@ -173,8 +173,9 @@ Release signing reads credentials from `local.properties` or environment variabl
 
 **An AyeBee Creation** — Part of the **AyeBee Online** portfolio.
 
+- **Co-developed with Gemini Helium** — Google DeepMind's model, used as the pair-programming partner across the `v1.0.0` build (design, pipeline algorithms, hardening and docs). It is a development-time collaborator only: the app itself has no model, no SDK and no `INTERNET` permission.
 - Website: [www.Ayebee.online](https://www.ayebee.online)
 - Telegram: [@ayebee20](https://t.me/ayebee20)
 - X (Twitter): [@AyeBee_me](https://x.com/AyeBee_me)
 
-Licensed under the [MIT License](LICENSE) *(replace before publishing if you prefer a different license)*.
+Released under the [MIT License](LICENSE) — free to download, build, fork, redistribute and use, commercially or otherwise.

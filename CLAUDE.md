@@ -16,7 +16,7 @@ Summary of locked decisions and constraints. Source of truth: [PRD.md](PRD.md). 
   - `originals/<Album>/<Album>_YYYYMMDD-HHMMSS-NN_orig.jpg`
   - `originals/pages/<Album>/<Album>_YYYYMMDD-HHMMSS_page.jpg`
   - Default JPEG quality 95 (configurable 85/92/95/100), no GPS metadata, page-capture timestamp shared across crops from the same page (`-01`, `-02`, ...).
-- **Privacy in git:** Never commit real photos, test scans, APKs, keystores, signing keys, or `local.properties`. Any GitHub repo must be private.
+- **Privacy in git:** Never commit real photos, test scans, APKs, keystores, signing keys, or `local.properties`. This repository is **public and MIT-licensed**: anyone may download, build, fork and use the app freely. Keep the code shareable — the thing that stays private is your own data (photos, scans, keys, `local.properties`), never the source.
 
 ## Technical stack (PRD §11)
 - **Language & UI:** Kotlin (`2.2.20` via AGP `9.5.0` built-in Kotlin + Compose Compiler plugin), Jetpack Compose BOM `2026.11.01` (`compileSdk 37.1`, `minSdk 33` [Android 13+], `targetSdk 36`), Gradle `9.6.0`.
