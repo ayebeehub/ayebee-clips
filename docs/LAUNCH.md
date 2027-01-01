@@ -9,7 +9,9 @@
 
 ---
 
-## 1. Release Artifacts & Verification
+## 1. Build Artifacts & Verification
+
+> **What is actually published:** only **`AyeBeeCLIPS-1.0.0-release.apk`**, as a release asset on the [GitHub Releases page](https://github.com/ayebeehub/ayebee-clips/releases/latest). The other rows below are local build outputs kept in the build bundle — they are **not** downloadable from GitHub.
 
 | Artifact | Size | Signing | SHA-256 |
 |---|---|---|---|
@@ -53,7 +55,7 @@
 3. Open the downloaded APK and allow installation from your browser/Files app.
 4. Launch **AyeBee CLIPS**, grant **Camera** permission (the only permission requested), and verify your storage folder under **Menu → Settings → Folders**.
 
-### Notes on Debug APK
+### Notes on Debug APK *(not published)*
 - **`AyeBeeCLIPS-1.0.0-debug.apk`** uses this build VM's Android Debug certificate (`SHA-256: d5ef0ecb...`). If your previous `v0.4.0` was built with a different debug keystore, Android will also ask you to uninstall `v0.4.0` once. For daily use, **`AyeBeeCLIPS-1.0.0-release.apk`** is strongly recommended (40 MB smaller, faster R8-optimized code, production-signed).
 
 ---
