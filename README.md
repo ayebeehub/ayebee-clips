@@ -11,6 +11,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/release-v1.0.0-E4572E?style=flat-square" alt="Release v1.0.0"/>
+  <a href="https://github.com/ayebeehub/ayebee-clips/actions/workflows/android-ci.yml"><img src="https://github.com/ayebeehub/ayebee-clips/actions/workflows/android-ci.yml/badge.svg?branch=main" alt="Android CI &amp; Offline Permission Audit"/></a>
   <img src="https://img.shields.io/badge/Android-13%2B%20(API%2033–36)-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 13+"/>
   <img src="https://img.shields.io/badge/INTERNET%20permission-NONE-2E9A54?style=flat-square" alt="Zero INTERNET permission"/>
   <img src="https://img.shields.io/badge/OpenCV-4.14.0-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV 4.14.0"/>
