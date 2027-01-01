@@ -105,7 +105,7 @@ uses-permission: name='me.ayebee.sop.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
 
 ## Installation (`v1.0.0`)
 
-1. Download **`AyeBeeCLIPS-1.0.0-release.apk`** (46 MB, universal `arm64-v8a` + `armeabi-v7a`, R8 shrunk) from the [Releases](../../releases) page.
+1. Download **`AyeBeeCLIPS-1.0.0-release.apk`** (46 MB, universal `arm64-v8a` + `armeabi-v7a`, R8 shrunk) from the [Releases page](https://github.com/ayebeehub/ayebee-clips/releases/latest).
 2. If upgrading from an older debug-signed build (`v0.1.0`–`v0.4.0`), save any staged batch first and uninstall the old build once. Your saved photos in `Pictures/myCLIPS/` remain untouched.
 3. Sideload the APK on any **Android 13+ (API 33+)** device and grant **Camera** permission.
 4. *(Optional)* In your gallery/cloud backup app (e.g., Google Photos), exclude `Pictures/myCLIPS/` if you want scans strictly local.

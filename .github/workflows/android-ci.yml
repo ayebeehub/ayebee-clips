@@ -51,6 +51,25 @@ jobs:
           fi
           echo "Offline permission audit passed."
 
+      # The shipped artifact is the R8-shrunk release build, so CI must prove it
+      # compiles and keeps its permissions. No signing config is present in CI, so
+      # this produces app-release-unsigned.apk — the manifest is identical.
+      - name: Build Release APK (R8 shrink — the shipped variant)
+        run: ./gradlew assembleRelease --stacktrace
+
+      - name: Audit release APK permissions (R8-shrunk artifact)
+        run: |
+          AAPT2="$ANDROID_HOME/build-tools/37.0.0/aapt2"
+          APK=$(ls app/build/outputs/apk/release/*.apk | head -1)
+          echo "auditing: $APK ($(stat -c%s "$APK") bytes)"
+          PERMS=$("$AAPT2" dump permissions "$APK")
+          echo "$PERMS"
+          if echo "$PERMS" | grep -qE "android\.permission\.(INTERNET|ACCESS_NETWORK_STATE|READ_EXTERNAL_STORAGE|WRITE_EXTERNAL_STORAGE|READ_MEDIA_IMAGES)"; then
+            echo "::error::Forbidden network or storage permission detected in the RELEASE APK!"
+            exit 1
+          fi
+          echo "Release permission audit passed."
+
       - name: Upload test reports
         if: always()
         uses: actions/upload-artifact@v4
